@@ -7,7 +7,7 @@ Welcome to the ungit-react wiki!
 ┖----------┚
 
 #XXX present this block is a component, sometime it's a HTML tag, like DIV.
-:OOO present it's a viewModel value to decide if this component display or not.
+:OOO present it's a viewModel value/function to decide if this component display or not.
 
 
 ┌-------------------------------------#app-------------------------------------------┓
