@@ -1,6 +1,6 @@
 ### Header Component Structure
 
-1. When typing in input w/ `autocomplete`, it will debounce and send a request to `/fs/listDirectories` to get folder list.
+1. When typing in input with `autocomplete`, it will debounce and send a request to `/fs/listDirectories` to get folder list.
 2. When submitting the form, it will browse to `repository?path=` with input path.
 
 ```
