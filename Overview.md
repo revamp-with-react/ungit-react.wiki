@@ -1,5 +1,3 @@
-Welcome to the ungit-react wiki!
-
 ### ungit Component structure
 ```
 ┌---#XXX---┓
